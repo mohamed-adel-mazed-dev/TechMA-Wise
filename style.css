@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    background: #111;
+    color: white;
+    line-height: 1.8;
+}
+
+.top, footer {
+    background: #000;
+}
+
+.top {
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 2px solid #d4af37;
+}
+
+.web {
+    color: #d4af37;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 5px;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+    color: #d4af37;
+    border-bottom: 2px solid #d4af37;
+}
+
+.bu {
+    display: flex;
+    gap: 10px;
+}
+
+.bu a {
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.bu a:hover {
+    background: #d4af37;
+    color: black;
+    transform: translateY(-3px);
+}
+
+.ww {
+    width: 85%;
+    margin: 40px auto;
+    animation: fade 1s ease;
+}
+
+.hero {
+    width: 100%;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid #d4af37;
+    animation: move 2s infinite alternate ease-in-out;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.ui, section {
+    background: #1c1c1c;
+    border-radius: 10px;
+    margin-top: 25px;
+    padding: 25px;
+}
+
+.ui {
+    text-align: center;
+    border: 1px solid #d4af37;
+    padding: 50px 20px;
+    transition: 0.3s;
+}
+
+.zz{
+    transition: 0.3s;
+}
+.ui:hover, .zz:hover {
+    transform: scale(1.1);
+}
+
+.ui h1 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.aa {
+    color: #ccc;
+}
+
+section {
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+section:hover {
+    border-color: #d4af37;
+}
+
+section h2 {
+    color: #d4af37;
+    margin-bottom: 15px;
+    border-right: 4px solid #d4af37;
+    padding-right: 10px;
+}
+
+.vb {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.problem, .solution {
+    background: #111;
+    padding: 20px;
+    flex: 1;
+    border: 1px solid #8f8e8e;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.problem:hover, .solution:hover {
+    border-color: #d4af37;
+    transform: translateY(-7px) scale(1.1);
+    box-shadow: 0 8px 20px #000 ;
+}
+
+.problem h3, .solution h3 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.goals {
+    padding-right: 25px;
+}
+
+.goals li {
+    margin-bottom: 10px;
+}
+
+button {
+    background: #d4af37;
+    color: black;
+    padding: 5px 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: translateY(-3px) scale(1.1);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #d4af37;
+    color: #ccc;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes move {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-15px);
+    }
+}
